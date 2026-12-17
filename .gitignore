@@ -1,0 +1,12 @@
+build/
+JUCE/
+backups/
+*.exe
+*.vst3
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+.vs/
+CMakeUserPresets.json
